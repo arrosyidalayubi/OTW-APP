@@ -1,0 +1,19 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+
+@theme {
+  /* Kustomisasi font atau warna tambahan jika diperlukan untuk OTW */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  /* Contoh kustomisasi warna brand spesifik OTW */
+  --color-otw-blue: #1d4ed8; 
+}
+
+/* Base styles untuk memastikan scroll smooth saat klik navigasi */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 antialiased text-slate-900;
+}
